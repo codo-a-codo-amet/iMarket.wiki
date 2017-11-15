@@ -25,11 +25,8 @@ INSERT INTO user_state (state_name) VALUES ("Vendedor");
 
 
 ## User
+Para insertar un usuario se deben tener cargados los datos en las tablas user_state, user_types, user_details ya que son Foreign Keys en la tabla user.
 
-Para insertar un usuario
 INSERT INTO user (username, email, password, user_state_ID, user_details_ID, user_types_ID) VALUES ("walterc","waceballo@gmail.com", "1234", 1, 1, 1);
 
 
-## USer details
-asdad
-asdad
