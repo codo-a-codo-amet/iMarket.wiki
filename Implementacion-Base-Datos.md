@@ -8,9 +8,21 @@
 3- user
 
 ## User Status
+Para insertar un Estado de Usuario, solo necesita una descripción (20 caracteres):
+
+INSERT INTO user_types (user_types) VALUES ("Vigente");
 
 
 ## User Types
+Para insertar un Tipo de Usuario, solo necesita una descripción (45 caracteres):
+
+INSERT INTO user_state (state_name) VALUES ("Vendedor");
+
+## User Details
+Para insertar los detalles del Usuario, necesita cargar si o si name (30 caracteres), surname, (45 caracteres), dni, (entero), birth_date, (date):
+
+INSERT INTO user_state (state_name) VALUES ("Vendedor");
+
 
 ## User
 
