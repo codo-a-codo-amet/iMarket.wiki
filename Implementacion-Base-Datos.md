@@ -1,5 +1,5 @@
 # Lista de queries:
-1- User Status
+1- User State
 
 2- User Types
 
