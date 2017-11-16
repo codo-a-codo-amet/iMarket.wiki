@@ -11,6 +11,11 @@
 
 5- Products
 
+6- Ranking
+
+7- Pay
+
+8- Transactions
 
 ## User Status
 Para insertar un Estado de Usuario, solo necesita una descripción (20 caracteres):
@@ -35,3 +40,10 @@ INSERT INTO user (username, email, password, user_state_ID, user_details_ID, use
 ## Category
 
 ## Products
+
+## Ranking
+
+## Pay
+
+## Transactions
+
