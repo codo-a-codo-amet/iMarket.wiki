@@ -38,12 +38,21 @@ Para insertar un usuario se deben tener cargados los datos en las tablas user_st
 INSERT INTO user (username, email, password, user_state_ID, user_details_ID, user_types_ID) VALUES ("walterc","waceballo@gmail.com", "1234", 1, 1, 1);
 
 ## Category
+Para insertar una Categoria del Producto, solo necesita una descripción (45 caracteres):
+
+INSERT INTO category (description) VALUES ("Auto");
 
 ## Products
 
 ## Ranking
+Para insertar un ranking, solo necesita una descripción (30 caracteres):
+
+INSERT INTO category (description) VALUES ("Auto");
 
 ## Pay
+Para insertar un medio de pago, solo necesita una descripción (30 caracteres):
+
+INSERT INTO pay (description) VALUES ("Efectivo");
 
 ## Transactions
 
